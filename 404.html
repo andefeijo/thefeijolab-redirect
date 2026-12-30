@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Feijó Lab has moved</title>
+<link rel="canonical" href="https://www.feijolab.com/">
+<script>
+  // Send visitors to the same page on the new site (/team -> /team/)
+  var p = location.pathname.replace(/\/+$/, "").replace(/^\/(home|index\.html|404\.html)$/, "");
+  location.replace("https://www.feijolab.com" + p + "/" + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://www.feijolab.com/"></noscript>
+</head>
+<body>
+<p>The Feijó Lab website has moved to <a href="https://www.feijolab.com/">www.feijolab.com</a>.</p>
+</body>
+</html>
